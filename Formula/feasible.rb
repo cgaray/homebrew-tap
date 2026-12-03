@@ -1,29 +1,35 @@
 class Feasible < Formula
   desc "Fast pure-Rust LP, QP, MIP, and MIQP solver"
   homepage "https://github.com/cgaray/feasible"
-  version "0.3.2"
+  version "0.3.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/cgaray/feasible/releases/download/v0.3.2/feasible-0.3.2-aarch64-apple-darwin.tar.gz"
-      sha256 "5c029ebba0323c1bcc92683421dd421fc61f185e27b21223a8cafacb75f99917"
+      url "https://github.com/cgaray/feasible/releases/download/v0.3.3/feasible-0.3.3-aarch64-apple-darwin.tar.gz"
+      sha256 "6cf1f6b63196cd7c5301e561ce3fe29a2baf47152611afbe78f6851d87525001"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cgaray/feasible/releases/download/v0.3.2/feasible-0.3.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c51a861ae265075f017a488714613e1d78121e8424b303fc8e1a8d1cce6ff3c0"
+      url "https://github.com/cgaray/feasible/releases/download/v0.3.3/feasible-0.3.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cda8188b83e28c4f32a2f4c9af85e10edc2a159a7426523484dfc042a8397559"
     end
     on_arm do
-      url "https://github.com/cgaray/feasible/releases/download/v0.3.2/feasible-0.3.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d9e27602ff4392fb2b67d309daf680984629e47c78117f93f7179c1e2a4ad38d"
+      url "https://github.com/cgaray/feasible/releases/download/v0.3.3/feasible-0.3.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d5c946e95be02b51753a5870c48978643886da554e8a961e465b515cd12ba047"
     end
   end
 
   def install
     bin.install "feasible"
+    man1.install "man/feasible.1", "man/feasible-mcp.1"
+    man5.install "man/feasible-formats.5"
+    man7.install "man/feasible-examples.7"
+    bash_completion.install "completions/feasible.bash" => "feasible"
+    zsh_completion.install "completions/_feasible"
+    fish_completion.install "completions/feasible.fish"
   end
 
   test do
