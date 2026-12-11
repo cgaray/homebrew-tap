@@ -1,33 +1,34 @@
 class Fluxome < Formula
   desc "Constraint-based metabolic modeling: FBA, FVA, gene deletions and more"
   homepage "https://github.com/cgaray/fluxome"
-  version "0.1.1"
+  version "0.2.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.1.1/fluxome-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "6a59ef45dc4369a34bdf9f1cf74605d3ecb6a68a55c537f65c36927d20e5e490"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.0/fluxome-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "150ba54e582d6824a60d0cd9a9aeb1adb167ce64faacec18a1bc4918d9455076"
     end
     on_intel do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.1.1/fluxome-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "4efd6af270628923b63c993004009952e2e39918b0d52a99b62c9b09b5dc2f5e"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.0/fluxome-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "429a8a533c9d4a68be8832daebca74a845d0d8cacfcf683558713151d17dac05"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.1.1/fluxome-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8398385a3c979fdd68f468161854936a9570e0d1c2acc095a3a75bed9cb58545"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.0/fluxome-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "26cbeeb8a4a2db46df1b22e56291e2eb4ff930ee5b08d4611a1fc21bbb8e18ff"
     end
     on_arm do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.1.1/fluxome-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ac29e6b6f01fd9aa8fa397cdae75caf31ec7e96c6d4a2640fdc6383c61b740a0"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.0/fluxome-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "40d375b9fee736aef4c6ac8080fbf9d7167ba2de9018835daf2efc2c8c13b0da"
     end
   end
 
   def install
     bin.install "fluxome"
+    generate_completions_from_executable(bin/"fluxome", shell_parameter_format: :clap)
   end
 
   test do
