@@ -1,24 +1,24 @@
 class Feasible < Formula
   desc "Fast pure-Rust LP, QP, QCP, MIP, and MIQP solver"
   homepage "https://github.com/cgaray/feasible"
-  version "0.5.0"
+  version "0.5.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/cgaray/feasible/releases/download/v0.5.0/feasible-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "cd454b9c04005e9cb94fc61d768aa35ce4df86638da17f50a6668813e2feb04c"
+      url "https://github.com/cgaray/feasible/releases/download/v0.5.1/feasible-0.5.1-aarch64-apple-darwin.tar.gz"
+      sha256 "f9650115c9282c13b20c7bed68b0c7ec914a0c7b6610d3210b19ed9f3fc49a70"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cgaray/feasible/releases/download/v0.5.0/feasible-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b11117b0b6042d953aceae845746729256b470be15a2ab46d0d2f39304bbff28"
+      url "https://github.com/cgaray/feasible/releases/download/v0.5.1/feasible-0.5.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "79157f09f54a67155e0418805019ce6697c57e39a0babb02f639665709e7afda"
     end
     on_arm do
-      url "https://github.com/cgaray/feasible/releases/download/v0.5.0/feasible-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "986da09c6bba8ca82f6632ae3f5964d4861d6c60eeabae9890be99a4df00261e"
+      url "https://github.com/cgaray/feasible/releases/download/v0.5.1/feasible-0.5.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a07e8ae7efb169a9cbb6ad542bff106d2952de604c3c8f43a07d5490eea83b08"
     end
   end
 
