@@ -1,28 +1,28 @@
 class Fluxome < Formula
   desc "Constraint-based metabolic modeling: FBA, FVA, gene deletions and more"
   homepage "https://github.com/cgaray/fluxome"
-  version "0.2.5"
+  version "0.2.6"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.2.5/fluxome-0.2.5-aarch64-apple-darwin.tar.gz"
-      sha256 "928fab45dcbaa35dd6fbba1a0faaf482f1e0fdd9bea73686a9b31e874cb200bf"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.6/fluxome-0.2.6-aarch64-apple-darwin.tar.gz"
+      sha256 "4f9c1dea6eda285b828376d0fbdbc17cb23d85ba03f6bcb91d966ddf32c93107"
     end
     on_intel do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.2.5/fluxome-0.2.5-x86_64-apple-darwin.tar.gz"
-      sha256 "05cab9e3a8e63183989db0cb39ff21ab784ad0552842330af93c3ae71ade09b9"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.6/fluxome-0.2.6-x86_64-apple-darwin.tar.gz"
+      sha256 "68b78456f98dec7156eaef149c9abd9772797d51f57a8705bfbef269f6e3142f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.2.5/fluxome-0.2.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f58fad7d90751552806d0f8c41cd3e268f0d93727379c9c2d9535aa4e50ce60c"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.6/fluxome-0.2.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d0e2dd6403c40cb21d32f8799c2f4013a8208df84cf563a1e86c1a466d426336"
     end
     on_arm do
-      url "https://github.com/cgaray/fluxome/releases/download/v0.2.5/fluxome-0.2.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4497b14af86e4defeb2cc394b420d07179487ff526fff73aa44c704652df26d6"
+      url "https://github.com/cgaray/fluxome/releases/download/v0.2.6/fluxome-0.2.6-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e7da29348c124325f40613d919eb1632d65cf53bde683e7543f93005de95e534"
     end
   end
 
